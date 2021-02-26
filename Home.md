@@ -1,6 +1,6 @@
 # 第一周筆記
 
-## 範例
+## HTML範例
 
 ```html
 <!DOCTYPE html>
