@@ -17,9 +17,9 @@
 </html>
 ```
 
-# Markdown語法
+# Markdown語法[範例](example.md)
 
-## 範例
+## 原始碼
 
 ```md
 # 一级標題
