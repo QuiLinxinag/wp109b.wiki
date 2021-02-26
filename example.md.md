@@ -25,7 +25,7 @@
   2. 三七
   3. 二十一
 
-[連結](http://example.com)
+[連結](https://github.com/QuiLinxinag/wp109b/wiki)
 
 ![圖](Icon-pictures.png "icon")
 
