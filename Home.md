@@ -1,21 +1,5 @@
 #第一周
 ## [HTML範例](week1.md)
-## HTML範例
-
-```html
-<!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
-```
 
 # Markdown語法[範例](example.md)
 
