@@ -3,5 +3,4 @@
 
 # Markdown語法
 
-## [範例](markdown.md)
-## [成果]()
+## [範例及成果](markdown.md)
