@@ -1,3 +1,5 @@
+# 結果
+
 # 一级標題
 
 ## 二级標題
@@ -33,7 +35,7 @@
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 
-# 結果
+# 範例程式碼
 
 ```md
 # 一级標題
