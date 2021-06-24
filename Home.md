@@ -23,4 +23,4 @@
 ## [程式碼範例](week5.md)
 
 # 上課心得
-## [https://github.com/QuiLinxinag/wp109b/blob/main/Readme2.md](https://github.com/QuiLinxinag/wp109b/blob/main/Readme2.md)
+[https://github.com/QuiLinxinag/wp109b/blob/main/Readme2.md](https://github.com/QuiLinxinag/wp109b/blob/main/Readme2.md)
